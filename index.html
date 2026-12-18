@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Clone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">NETFLIX</div>
+  <div class="nav">
+    <select><option>English</option><option>Hindi</option></select>
+    <button onclick="alert('Sign In UI Only - For Task 4')">Sign In</button>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Unlimited movies, TV shows and more</h1>
+  <p>Starts at ₹149. Cancel at any time.</p>
+  <p>Ready to watch? Enter your email to create or restart your membership.</p>
+  <div class="email-box">
+    <input type="email" id="email" placeholder="Email address">
+    <button onclick="getStarted()">Get Started ></button>
+  </div>
+  <p id="msg"></p>
+</section>
+
+<section class="trending">
+  <h2>Trending Now</h2>
+  <div class="row" id="trendingRow"></div>
+</section>
+
+<section class="trending">
+  <h2>Top 10 Movies in India Today</h2>
+  <div class="row" id="top10Row"></div>
+</section>
+
+<section class="reasons">
+  <h2>More reasons to join</h2>
+  <div class="reason-grid">
+    <div class="reason-card"><h3>Enjoy on your TV</h3><p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV and more.</p></div>
+    <div class="reason-card"><h3>Download your shows</h3><p>Save your favourites easily and always have something to watch.</p></div>
+    <div class="reason-card"><h3>Watch everywhere</h3><p>Stream unlimited movies on your phone, tablet, laptop and TV.</p></div>
+    <div class="reason-card"><h3>Create profiles for kids</h3><p>Send kids on adventures with their favourite characters.</p></div>
+  </div>
+</section>
+
+<section class="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item"><button onclick="toggleFaq(this)">What is Netflix? <span>+</span></button><p class="faq-answer">Netflix is a streaming service that offers award-winning TV shows, movies, anime, documentaries and more.</p></div>
+  <div class="faq-item"><button onclick="toggleFaq(this)">How much does Netflix cost? <span>+</span></button><p class="faq-answer">Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p></div>
+  <div class="faq-item"><button onclick="toggleFaq(this)">Where can I watch? <span>+</span></button><p class="faq-answer">Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web.</p></div>
+  <div class="faq-item"><button onclick="toggleFaq(this)">How do I cancel? <span>+</span></button><p class="faq-answer">Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online.</p></div>
+</section>
+
+<footer>
+  <p>Questions? Call 000-800-919-1694</p>
+  <p>Made by Laxmi | Clone for Learning Purpose - Alfido Tech Task 4</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

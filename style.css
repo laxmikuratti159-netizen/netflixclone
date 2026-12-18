@@ -1,0 +1,32 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #000; color: #fff; }
+
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; position: absolute; width: 100%; z-index: 10; }
+.logo { color: #e50914; font-size: 32px; font-weight: 900; letter-spacing: 1px; }
+.nav select { padding: 8px; background: #000; color: #fff; border: 1px solid #fff; border-radius: 4px; }
+.nav button { background: #e50914; color: #fff; border: none; padding: 8px 16px; border-radius: 4px; font-weight: bold; cursor: pointer; margin-left: 10px; }
+
+.hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/1600/900?random=1'); background-size: cover; text-align: center; padding: 160px 20px 80px; }
+.hero h1 { font-size: 48px; max-width: 700px; margin: 0 auto 15px; }
+.hero p { font-size: 18px; margin: 10px 0; }
+.email-box { display: flex; justify-content: center; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.email-box input { padding: 14px; width: 320px; background: rgba(0,0,0,0.6); border: 1px solid #aaa; color: #fff; border-radius: 4px; }
+.email-box button { background: #e50914; color: #fff; border: none; padding: 14px 25px; font-size: 18px; font-weight: bold; border-radius: 4px; cursor: pointer; }
+
+.trending { padding: 30px 40px; }
+.trending h2 { margin-bottom: 15px; }
+.row { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 10px; }
+.row img { width: 180px; height: 260px; object-fit: cover; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+.row img:hover { transform: scale(1.05); }
+
+.reasons { padding: 20px 40px; }
+.reason-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 15px; }
+.reason-card { background: #1a0a2e; padding: 20px; border-radius: 12px; }
+.reason-card h3 { margin-bottom: 10px; }
+.reason-card p { color: #ccc; font-size: 14px; }
+
+.faq { padding: 30px 40px; max-width: 900px; margin: auto; }
+.faq-item { margin: 8px 0; }
+.faq-item button { width: 100%; background: #2d2d2d; color: #fff; border: none; padding: 20px; text-align: left; font-size: 18px; display: flex; justify-content: space-between; cursor: pointer; }
+.faq-answer { display: none; background: #2d2d2d; padding: 20px; margin-top: 2px; color: #ddd; }
+footer { text-align: center; padding: 30px; color: #aaa; font-size: 14px; }
